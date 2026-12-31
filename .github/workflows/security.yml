@@ -68,7 +68,7 @@ jobs:
       # action). The config adds detectors for the ImmobilienScout24
       # credentials and PGP private keys, which the built-in ones miss.
       - name: TruffleHog Scan
-        uses: trufflesecurity/trufflehog@1b6c76a75e7c73c7b84fab503cc15fe4d3b1a821 # v3.100.2
+        uses: trufflesecurity/trufflehog@3dc82c45120c916f3c5bbc5d56f4a75bbb70cb47 # v3.101.0
         with:
           path: ./
           version: 3.99.9@sha256:2ec535840f860aa27f11fee20222fb790326ecd66325c96bd49d02ec6af46eca
